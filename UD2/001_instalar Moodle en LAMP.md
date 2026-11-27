@@ -144,3 +144,6 @@ http://localhost
 Sigue los pasos de configuración.
 
 ## 9. Instalación completada
+
+moodleuser
+ClaveSegura1!
